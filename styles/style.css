@@ -86,6 +86,7 @@ nav a:hover{
 }
 .hero{
     align-content: center;
+    justify-content: center;
     width: 100%;
     min-height:100vh;
     display:flex;
@@ -102,7 +103,7 @@ nav a:hover{
     background-repeat:no-repeat;
 }
 .hero-content{
-    width: 100%;
+    width: 75%;
 }
 .hero h1{
     font-family:'Bodoni Moda', serif;
