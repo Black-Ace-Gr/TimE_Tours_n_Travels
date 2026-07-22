@@ -6,7 +6,7 @@ document.getElementById("contactForm").addEventListener("submit", function(e) {
     const details = document.getElementById("details").value;
 
     const message =
-`Hello Jokibo,
+`Hello TimE,
 Name: ${name}
 Email: ${email}
 
